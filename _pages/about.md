@@ -26,11 +26,11 @@ I am currently a PhD student in the <a  href = 'https://www.publichealth.columbi
 
 <head>My research interests revolve around the following areas:</head>
 
-- Explainable AI: Leveraging predictive power of deep learning and the use of attention-based transformer models in development of cancer drugs.
+- Explainable AI: Leveraging predictive power of deep learning and the use of attention-based transformer models in drug discovery.
   
 - Clinical Trials: AI and clinical trials, design, implementation and evaluation of randomized trials within the hospital settings.
   
-- Personalized Medicine: Flexible methods for identifying predictive biomarkers in Oncology.
+- Personalized Medicine: Methods for predictive biomarkers discovery in oncology.
 
 
 
