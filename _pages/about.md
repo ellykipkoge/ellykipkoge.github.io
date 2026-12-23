@@ -27,7 +27,7 @@ I am currently a PhD student at Columbia University.
 
 <head>My research interests revolve around the following areas:</head>
 
-- Explainable AI: Leveraging predictive power of deep learning and the use of attention-based transformer models in drug discovery.
+- Explainable AI: Leveraging predictive power of deep learning and the use of attention-based transformer models in drug development.
   
 - Clinical Trials: AI and clinical trials, design, implementation and evaluation of randomized trials within the hospital settings.
   
